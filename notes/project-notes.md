@@ -17,3 +17,4 @@
 - docs: note the catalog data file
 - docs: record the profile sources
 - docs: note the reader guide
+- docs: record the compare table
