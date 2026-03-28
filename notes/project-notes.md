@@ -15,3 +15,4 @@
 - docs: note the dark theme contrast
 - docs: record the favicon mark
 - docs: note the catalog data file
+- docs: record the profile sources
