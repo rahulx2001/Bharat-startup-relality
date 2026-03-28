@@ -14,3 +14,4 @@
 - docs: record the keyboard hint
 - docs: note the dark theme contrast
 - docs: record the favicon mark
+- docs: note the catalog data file
