@@ -18,3 +18,4 @@
 - docs: record the profile sources
 - docs: note the reader guide
 - docs: record the compare table
+- docs: note the favicon sizes
