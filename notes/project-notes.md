@@ -4,3 +4,4 @@
 - docs: record the research quality labels
 - docs: note the compare view behavior
 - docs: note the public catalog constraints
+- docs: note the static site layout
