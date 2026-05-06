@@ -5,3 +5,4 @@
 - docs: note the compare view behavior
 - docs: note the public catalog constraints
 - docs: note the static site layout
+- docs: record the search shortcut
