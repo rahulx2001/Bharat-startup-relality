@@ -20,3 +20,4 @@
 - docs: record the compare table
 - docs: note the favicon sizes
 - docs: note the docs folder
+- docs: record the pipeline folder
