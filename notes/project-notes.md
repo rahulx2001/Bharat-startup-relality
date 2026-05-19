@@ -22,3 +22,4 @@
 - docs: note the docs folder
 - docs: record the pipeline folder
 - docs: note the scripts folder
+- docs: record the tests folder
