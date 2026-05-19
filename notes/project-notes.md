@@ -19,3 +19,4 @@
 - docs: note the reader guide
 - docs: record the compare table
 - docs: note the favicon sizes
+- docs: note the docs folder
