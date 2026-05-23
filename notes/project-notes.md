@@ -8,3 +8,4 @@
 - docs: record the search shortcut
 - docs: note the startup failure profiles
 - docs: record the pivot and comeback examples
+- docs: note the AI rebuild ideas
