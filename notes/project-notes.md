@@ -7,3 +7,4 @@
 - docs: note the static site layout
 - docs: record the search shortcut
 - docs: note the startup failure profiles
+- docs: record the pivot and comeback examples
