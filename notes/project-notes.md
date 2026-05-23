@@ -12,3 +12,4 @@
 - docs: record the source checks
 - docs: note the terminal style interface
 - docs: record the keyboard hint
+- docs: note the dark theme contrast
