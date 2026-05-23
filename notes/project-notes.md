@@ -9,3 +9,4 @@
 - docs: note the startup failure profiles
 - docs: record the pivot and comeback examples
 - docs: note the AI rebuild ideas
+- docs: record the source checks
