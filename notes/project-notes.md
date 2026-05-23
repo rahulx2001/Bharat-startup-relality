@@ -10,3 +10,4 @@
 - docs: record the pivot and comeback examples
 - docs: note the AI rebuild ideas
 - docs: record the source checks
+- docs: note the terminal style interface
