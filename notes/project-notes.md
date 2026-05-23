@@ -13,3 +13,4 @@
 - docs: note the terminal style interface
 - docs: record the keyboard hint
 - docs: note the dark theme contrast
+- docs: record the favicon mark
