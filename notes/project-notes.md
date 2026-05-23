@@ -6,3 +6,4 @@
 - docs: note the public catalog constraints
 - docs: note the static site layout
 - docs: record the search shortcut
+- docs: note the startup failure profiles
