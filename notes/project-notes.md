@@ -24,3 +24,4 @@
 - docs: note the scripts folder
 - docs: record the tests folder
 - 2026-06-28: docs: update notes on the startup catalog
+- 2026-06-28: docs: update notes on the startup catalog (2)
