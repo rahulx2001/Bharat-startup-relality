@@ -117,3 +117,4 @@
 - 2026-08-02: docs: update notes on the startup catalog (42)
 - 2026-08-08: docs: update notes on the startup catalog
 - 2026-08-08: docs: update notes on the startup catalog (2)
+- 2026-08-08: docs: update notes on the startup catalog (3)
